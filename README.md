@@ -16,7 +16,7 @@
 
 💭 **[Amey's Arc](https://amey-thakur.github.io/)** ⟶ Advancing Ideas & Projects
 
-📚 **[AI Engineering](https://github.com/Amey-Thakur/AI-ENGINEERING)** ⟶ Fifty Lessons, Nothing Installed
+💻 **[AI Engineering](https://github.com/Amey-Thakur/AI-ENGINEERING)** ⟶ Fifty Lessons, Nothing Installed
 
 🎓 **[Computer Engineering](https://github.com/Amey-Thakur/COMPUTER-ENGINEERING)** & **[MEng](https://github.com/Amey-Thakur/MENG-COMPUTER-ENGINEERING)** ⟶ Throughout Courses
 
