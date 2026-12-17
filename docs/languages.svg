@@ -13,22 +13,22 @@
     <g transform="translate(30, 60)">
         <mask id="bar-mask"><rect width="435" height="14" rx="7" fill="white"/></mask>
         <rect width="435" height="14" rx="7" fill="#F0F6FC" fill-opacity="0.1"/>
-        <g mask="url(#bar-mask)"><rect x="0" width="119.89524310345772" height="14" fill="#3572A5"/><rect x="119.89524310345772" width="62.873641812734895" height="14" fill="#e34c26"/><rect x="182.7688849161926" width="55.17487864545255" height="14" fill="#DA5B0B"/><rect x="237.94376356164514" width="49.041039104485975" height="14" fill="#f1e05a"/><rect x="286.98480266613115" width="25.843046877381926" height="14" fill="#563d7c"/><rect x="312.8278495435131" width="20.06869466833289" height="14" fill="#e16737"/><rect x="332.896544211846" width="17.93709457372041" height="14" fill="#701516"/><rect x="350.8336387855664" width="16.30239149270574" height="14" fill="#b07219"/><rect x="367.13603027827213" width="12.560342600792904" height="14" fill="#555555"/><rect x="379.69637287906505" width="10.343582903637717" height="14" fill="#4F5D95"/><rect x="390.03995578270275" width="8.777284679994573" height="14" fill="#3178c6"/><rect x="398.8172404626973" width="8.268755138124291" height="14" fill="#6E4C13"/><rect x="407.0859956008216" width="7.393644774014646" height="14" fill="#89e051"/><rect x="414.47964037483626" width="4.896830770508256" height="14" fill="#888888"/><rect x="419.3764711453445" width="4.528281897150658" height="14" fill="#178600"/><rect x="423.90475304249514" width="4.528281897150658" height="14" fill="#a270ba"/><rect x="428.4330349396458" width="3.902561866315283" height="14" fill="#888888"/><rect x="432.3355968059611" width="2.6644031940389064" height="14" fill="#dea584"/></g></g><g transform="translate(30, 100)"><g transform="translate(0, 0)">
+        <g mask="url(#bar-mask)"><rect x="0" width="122.15457610094816" height="14" fill="#3572A5"/><rect x="122.15457610094816" width="62.225880142428636" height="14" fill="#e34c26"/><rect x="184.38045624337678" width="54.60643421437005" height="14" fill="#DA5B0B"/><rect x="238.98689045774682" width="48.53578913823632" height="14" fill="#f1e05a"/><rect x="287.52267959598316" width="25.576796430796442" height="14" fill="#563d7c"/><rect x="313.0994760267796" width="19.861935034177378" height="14" fill="#e16737"/><rect x="332.96141106095695" width="17.752295952127586" height="14" fill="#701516"/><rect x="350.71370701308456" width="16.134434554967754" height="14" fill="#b07219"/><rect x="366.8481415680523" width="12.430938477409345" height="14" fill="#555555"/><rect x="379.2790800454617" width="10.237017157715638" height="14" fill="#4F5D95"/><rect x="389.5160972031773" width="8.686855870383052" height="14" fill="#3178c6"/><rect x="398.20295307356037" width="8.18356550244869" height="14" fill="#6E4C13"/><rect x="406.38651857600905" width="7.317471046036049" height="14" fill="#89e051"/><rect x="413.7039896220451" width="5.678123036180497" height="14" fill="#888888"/><rect x="419.38211265822565" width="4.481628842535936" height="14" fill="#178600"/><rect x="423.8637415007616" width="4.481628842535936" height="14" fill="#a270ba"/><rect x="428.34537034329753" width="4.017676729795911" height="14" fill="#888888"/><rect x="432.36304707309347" width="2.636952926906608" height="14" fill="#dea584"/></g></g><g transform="translate(30, 100)"><g transform="translate(0, 0)">
             <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
             <text x="18" y="0" class="header">Python</text>
-            <text x="140" y="0" text-anchor="end" class="stat">27.6%</text>
+            <text x="140" y="0" text-anchor="end" class="stat">28.1%</text>
         </g><g transform="translate(150, 0)">
             <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
             <text x="18" y="0" class="header">HTML</text>
-            <text x="140" y="0" text-anchor="end" class="stat">14.5%</text>
+            <text x="140" y="0" text-anchor="end" class="stat">14.3%</text>
         </g><g transform="translate(300, 0)">
             <circle cx="5" cy="-4" r="5" fill="#DA5B0B"/>
             <text x="18" y="0" class="header">Jupyter Noteb..</text>
-            <text x="140" y="0" text-anchor="end" class="stat">12.7%</text>
+            <text x="140" y="0" text-anchor="end" class="stat">12.6%</text>
         </g><g transform="translate(0, 20)">
             <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
             <text x="18" y="0" class="header">JavaScript</text>
-            <text x="140" y="0" text-anchor="end" class="stat">11.3%</text>
+            <text x="140" y="0" text-anchor="end" class="stat">11.2%</text>
         </g><g transform="translate(150, 20)">
             <circle cx="5" cy="-4" r="5" fill="#563d7c"/>
             <text x="18" y="0" class="header">CSS</text>
@@ -68,7 +68,7 @@
         </g><g transform="translate(150, 80)">
             <circle cx="5" cy="-4" r="5" fill="#888888"/>
             <text x="18" y="0" class="header">TeX</text>
-            <text x="140" y="0" text-anchor="end" class="stat">1.1%</text>
+            <text x="140" y="0" text-anchor="end" class="stat">1.3%</text>
         </g><g transform="translate(300, 80)">
             <circle cx="5" cy="-4" r="5" fill="#178600"/>
             <text x="18" y="0" class="header">C#</text>
