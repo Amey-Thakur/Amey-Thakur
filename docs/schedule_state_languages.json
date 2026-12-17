@@ -4,12 +4,6 @@
   "current_offset_note": "cron minute differs per workflow; see each file",
   "runs": [
     {
-      "fired_utc": "2026-11-21T21:31:30Z",
-      "local": "2026-11-21T16:31:30-0500",
-      "local_hour": 16,
-      "offset": -5.0
-    },
-    {
       "fired_utc": "2026-11-22T12:23:14Z",
       "local": "2026-11-22T07:23:14-0500",
       "local_hour": 7,
@@ -241,6 +235,12 @@
       "fired_utc": "2026-12-17T10:51:13Z",
       "local": "2026-12-17T05:51:13-0500",
       "local_hour": 5,
+      "offset": -5.0
+    },
+    {
+      "fired_utc": "2026-12-17T20:24:48Z",
+      "local": "2026-12-17T15:24:48-0500",
+      "local_hour": 15,
       "offset": -5.0
     }
   ]
